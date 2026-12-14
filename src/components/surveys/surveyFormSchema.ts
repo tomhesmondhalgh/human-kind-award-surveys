@@ -7,7 +7,7 @@ export const surveyFormSchema = z.object({
     .min(1, { message: 'Survey name is required' })
     .min(3, { message: 'Survey name must be at least 3 characters' }),
   date: z.date({
-    required_error: 'Survey date is required',
+    error: 'Survey date is required',
   }),
   closeDate: z.date().optional(),
   recipients: z.string().optional(),
